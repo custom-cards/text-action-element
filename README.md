@@ -1,5 +1,7 @@
 # Text Action Element
 
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=custom-cards&repository=text-action-element&category=plugin)
+
 A very simple element for picture-elements card that shows static text that supports a tap action. I needed this component since I was building a media control panel using picture-elements and ran in to rendering bugs on iOS (in HA app). To solve that I generated a font using [glyphter.com](http://glyphter.com) and I needed a component to render the text but still make it a button. So I made this component as a lightweight alternative to custom button elements.
 
 ## Using the card
@@ -65,6 +67,8 @@ Icon with no action
 ```
 
 
+<!-- ha-marketplace:exclude-start -->
+
 ## Install
 
 ### Simple install
@@ -109,6 +113,8 @@ To do this, go to Configure UI -> Raw Config Editor and paste this under resourc
     card_urls:
       - https://raw.githubusercontent.com/custom-cards/text-action-element/master/tracker.json
   ```
+
+<!-- ha-marketplace:exclude-end -->
 
 ## Updating
 1. Find your `text-action-element-bundle.js` file in `config/www` or wherever you ended up storing it.
