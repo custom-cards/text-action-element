@@ -35,7 +35,7 @@
     "eslint-plugin-prettier": "^3.4.1",
     "eslint-plugin-react": "^7.12.4",
     "prettier": "^1.16.4",
-    "rollup": "^0.68.0",
+    "rollup": "^5.0.1",
     "rollup-plugin-node-resolve": "^3.4.0",
     "rollup-plugin-babel": "^4.3.2",
     "rollup-plugin-typescript2": "^0.19.3",
